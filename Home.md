@@ -14,18 +14,20 @@
 
 <br>
 
-***LAB***은 실습실 예약 및 조회를 관리하는 어플리케이션으로써 동의대학교 실습실의 효율적인 관리가 가능하도록 다양한 기능을 제공합니다.
+***LAB***은 실습실 예약 및 조회를 관리하는 어플리케이션으로써 동의대학교 **실습실의 효율적인 관리가 가능**하도록 **다양한 기능을 제공**합니다.
 
-불필요하게 운영되는 실습실을 줄이기 위해 사용자 수에 따라 실습실 개방을 자동화합니다. 
+**불필요하게 운영되는 실습실**을 줄이기 위해 **사용자 수에 따라 실습실 개방을 자동화**합니다. 
 
-학생들의 편의를 위해 실시간으로 강의실 현황 조회 기능을 제공하며, 조교 및 교수는 앱을 통해 실습실 관리, 수업 관리까지 할 수 있는 앱입니다.
+학생들의 편의를 위해 **실시간으로 강의실 현황 조회 기능**을 제공하며, **실습실 관리, 수업 관리** 기능까지 제공하여 **조교 및 교수의 편의**까지 고려한 앱입니다.
 
 <hr>
 
 
-***ToothFairy*** automates wear time management by **detecting whether or not users are wearing braces in real time**, and provides various status recording functions through artificial intelligence.
+***LAB*** is an application that manages the reservation and inquiry of the lab and provides various functions to enable efficient management of the lab at Dong-eui University.
 
-It is an app that relieves users of the burden of correctional treatment by automatically managing additional factors such as **hospital reservation management, prescription management, and chatbot** counseling as well as correctional treatment.
+**Automate the opening of labs based on the number of users to reduce unnecessary labs.**
+
+It provides a classroom status inquiry function in real time for the convenience of students, and also provides laboratory management and class management functions to consider the convenience of assistants and professors.
 
 <hr>
 

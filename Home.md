@@ -9,7 +9,7 @@
 
 <!-- LAB 배너 -->
 <div align="center">
-   <img src="https://raw.githubusercontent.com/Donghyeon0915/ToothFairy_data/master/banner_crop.png" width="100%"/> &nbsp;&nbsp;
+   <img src="https://raw.githubusercontent.com/Donghyeon0915/DataRepository/master/LAB_data/banner.png" width="100%"/> &nbsp;&nbsp;
 </div>
 
 <br>
@@ -73,84 +73,134 @@ It provides a classroom status inquiry function in real time for the convenience
 
 <br><br>
 
-> **교정 결과 보고서**
-- **사용자**의 **교정 결과**를 **보고서 형식**으로 **표현**합니다.
-- **치과 진료시 사용자의 상태**를 **한 눈에 파악**하기 위한 **자료**입니다.
-- **해당 기능**은 추후 **사용자 정보, 만성질환 여부, 복용 중인 약 정보** 등의 **정보**를 **포함**하는 **방향**으로 **개선 예정**입니다.
-
+> **실습실 현황 조회**
 <div align="center">
-   <img src="https://raw.githubusercontent.com/Donghyeon0915/ToothFairy_data/master/screenshot/4) 교정 보고서 목업.png"  width="25%"/>&nbsp;&nbsp;
-   <img src="https://raw.githubusercontent.com/Donghyeon0915/ToothFairy_data/master/screenshot/5) FAQ 목업.png"  width="25%"/>&nbsp;&nbsp;
+    <img src="https://raw.githubusercontent.com/Donghyeon0915/DataRepository/master/LAB_data/screenshot/실습실 현황 (2).png"  width="25%"/> &nbsp;&nbsp;
+    <img src="https://raw.githubusercontent.com/Donghyeon0915/DataRepository/master/LAB_data/screenshot/실습실 현황 (1).png"  width="25%"/> &nbsp;&nbsp;
 </div>
 
 <br><br>
 
-> **인공지능을 통한 상태 측정 & 기록 기능**
-- **인공지능**을 통해 **사용자의 상태**를 **측정**합니다.
-- ❗ **사용자**의 **상태를 진단하는 기능**이 **아닙니다.** ❗
-   - _의료법 상 비의료기관에서 임의로 환자의 상태를 진단할 수 없습니다._
-- 사용자의 상태를 **수치로 기록**하여 **변화하는 과정**을 **수치로 볼 수 있게하기 위한 기능**입니다.
-- **눈으로 보기 힘든 변화**까지도 **수치로 표현**하여 **동기부여를 극대화**합니다.
-
+> **실습실 예약**
+ 
 <div align="center">
-   <img src="https://raw.githubusercontent.com/Donghyeon0915/ToothFairy_data/master/screenshot/7) 안면 비대칭 목업.png"  width="25%"/>&nbsp;&nbsp;
-   <img src="https://raw.githubusercontent.com/Donghyeon0915/ToothFairy_data/master/screenshot/8) 주걱턱 목업.png"  width="25%"/>&nbsp;&nbsp;
-   <img src="https://raw.githubusercontent.com/Donghyeon0915/ToothFairy_data/master/screenshot/9) 칫솔 목업.png"  width="25%"/>&nbsp;&nbsp;
+    <img src="https://raw.githubusercontent.com/Donghyeon0915/DataRepository/master/LAB_data/screenshot/예약 화면 (사용자).png"  width="25%"/> &nbsp;&nbsp;
+    <img src="https://raw.githubusercontent.com/Donghyeon0915/DataRepository/master/LAB_data/screenshot/실습실 유의 사항.png"  width="25%"/> &nbsp;&nbsp;
+    <img src="https://raw.githubusercontent.com/Donghyeon0915/DataRepository/master/LAB_data/screenshot/예약 완료 화면.png"  width="25%"/> &nbsp;&nbsp;
 </div>
 
 <br><br>
 
-> **안면 비대칭 측정 & 기록**
-- 추후 업로드 예정
-
-> 칫솔모 교체 판별
-- 해당 기능은 **교정 환자를 위한 기능**입니다.
-- **인공지능**을 통해 **칫솔모 교체 여부**를 **판별**합니다.
+> **실습실 이용자 조회 (조교)**
 
 <div align="center">
-   <img src="https://raw.githubusercontent.com/Donghyeon0915/ToothFairy_data/master/screenshot/18) 칫솔모 비정상 목업.png"  width="25%"/>&nbsp;&nbsp;
-   <img src="https://raw.githubusercontent.com/Donghyeon0915/ToothFairy_data/master/screenshot/19) 칫솔모 정상 목업.png"  width="25%"/>&nbsp;&nbsp;
+    <img src="https://raw.githubusercontent.com/Donghyeon0915/DataRepository/master/LAB_data/screenshot/예약 화면 (조교).png"  width="25%"/> &nbsp;&nbsp;
+    <img src="https://raw.githubusercontent.com/Donghyeon0915/DataRepository/master/LAB_data/screenshot/실습실 이용자 목록.png"  width="25%"/> &nbsp;&nbsp;
 </div>
+
+<br><br>
+
+> **예약 내역 조회**
+> 
+<div align="center">
+    <img src="https://raw.githubusercontent.com/Donghyeon0915/DataRepository/master/LAB_data/screenshot/예약 내역 (승인완료).png"  width="25%"/> &nbsp;&nbsp;
+    <img src="https://raw.githubusercontent.com/Donghyeon0915/DataRepository/master/LAB_data/screenshot/예약 내역 (승인대기).png"  width="25%"/> &nbsp;&nbsp;
+</div>
+
+<br><br>
+
+
+> **실습실 관리 (추후 업로드 예정)**
+
+<br><br>
+
+> **프로필 관리**
+
+<div align="center">
+    <img src="https://raw.githubusercontent.com/Donghyeon0915/DataRepository/master/LAB_data/screenshot/프로필 화면 (2).png"  width="20%"/> &nbsp;&nbsp;
+    <img src="https://raw.githubusercontent.com/Donghyeon0915/DataRepository/master/LAB_data/screenshot/프로필 화면.png"  width="20%"/> &nbsp;&nbsp;
+    <img src="https://raw.githubusercontent.com/Donghyeon0915/DataRepository/master/LAB_data/screenshot/회원 정보 수정.png"  width="20%"/> &nbsp;&nbsp;
+    <img src="https://raw.githubusercontent.com/Donghyeon0915/DataRepository/master/LAB_data/screenshot/불편사항 접수.png"  width="20%"/> &nbsp;&nbsp;
+</div>
+
+<br><br>
+
+
+> **불편사항 조회 (조교)**
+
+<div align="center">
+   <img src="https://raw.githubusercontent.com/Donghyeon0915/DataRepository/master/LAB_data/screenshot/불편사항 접수 목록.png"  width="25%"/> &nbsp;&nbsp;
+   <img src="https://raw.githubusercontent.com/Donghyeon0915/DataRepository/master/LAB_data/screenshot/불편사항 접수 조회 (조교).png"  width="25%"/> &nbsp;&nbsp;
+</div>
+
+<br><br>
+
 
 _더 많은 예제와 사용법은 [Wiki][wiki]를 참고하세요._
 
 ## 📁 프로젝트 구조
 - 해당 프로젝트는 **MVVM 구조**를 기반으로 구현 되었습니다.
 <div align="center">
-   <img src="https://raw.githubusercontent.com/Donghyeon0915/ToothFairy_data/master/architecture/architecture.png"  width="100%"/>&nbsp;&nbsp;
+   <img src="https://raw.githubusercontent.com/Donghyeon0915/DataRepository/master/LAB_data/architecture/architecture.png"  width="100%"/>&nbsp;&nbsp;
 </div>
 
 ```
- 📂toothfairy
+ 📂LAB
     ├─ 📂adapter
+    │     └─ 📂data
     ├─ 📂application
-    ├─ 📂camerax
+    ├─ 📂custom
+    │     └─ 📂timetableview
     ├─ 📂data
-    ├─ 📂dto
-    │     └─ 📂ResponseDto
-    ├─ 📂entity
-    ├─ 📂mlkit
-    ├─ 📂model
+    │     ├─ 📂entity
+    │     ├─ 📂enum
+    │     ├─ 📂requestDto
+    │     └─ 📂responseDto
+    ├─ 📂receiver
+    ├─ 📂remote
     │     ├─ 📂repository
     │     └─ 📂service
-    ├─ 📂util
-    │     └─ 📂Extention
+    ├─ 📂utils
     ├─ 📂view
     │     ├─ 📂activity
-    │     ├─ 📂customview
+    │     ├─ 📂bottomsheet
     │     ├─ 📂fragment
-    │     ├─ 📂guideFragment
-    │     └─ 📂ui
-    └─ 📂viewModel
+    │     └─ 📂viewinitializer
+    │           ├─ 📂notify
+    │           └─ 📂reserv
+    └─ 📂viewmodel
 
 ```
+📕📗📘📙📝
+
+## 📕 클래스 다이어그램
+<div align="center">
+   <img src="https://raw.githubusercontent.com/Donghyeon0915/DataRepository/master/LAB_data/diagram/class_diagram.svg"  width="100%"/>&nbsp;&nbsp;
+</div>
+
+## 📘 ERD
+
+> **테이블 구조도**
+<div align="center">
+   <img src="https://raw.githubusercontent.com/Donghyeon0915/DataRepository/master/LAB_data/architecture/table_diagram.png"  width="100%"/>&nbsp;&nbsp;
+</div>
+
+> **ER 다이어그램**
+<div align="center">
+   <img src="https://raw.githubusercontent.com/Donghyeon0915/DataRepository/master/LAB_data/architecture/erd.png"  width="100%"/>&nbsp;&nbsp;
+</div>
+
+## 📙 WBS
+<div align="center">
+   <img src="https://raw.githubusercontent.com/Donghyeon0915/DataRepository/master/LAB_data/architecture/wbs.png"  width="100%"/>&nbsp;&nbsp;
+</div>
+
 ## ⚙ 개발 환경 설정
 
 모든 개발 의존성 설치 방법과 자동 테스트 슈트 실행 방법을 운영체제 별로 작성합니다.
 
 ```sh
-make install
-npm test
+추후 수정 예정
 ```
 
 ## 📅 업데이트 내역

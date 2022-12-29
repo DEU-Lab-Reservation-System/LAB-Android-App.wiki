@@ -40,23 +40,24 @@ It provides a classroom status inquiry function in real time for the convenience
 
 ## ✨ 기능 소개
 
-> **교정기 착용 여부 및 시간 측정**
-- **실시간**으로 **교정 장치 착용 여부 및 시간**을 **측정**합니다.
-- **착용 시간**을 **일별**로 **서버에 저장**합니다.
-- **알림**을 통해 **목표 착용 시간**에 **도달**할 수 있도록 합니다.
+> **앱 소개 화면**
 
 <div align="center">
-   <img src="https://raw.githubusercontent.com/Donghyeon0915/ToothFairy_data/master/screenshot/1) 홈 화면 목업.png"  width="25%"/> &nbsp;&nbsp;
+   <img src="https://raw.githubusercontent.com/Donghyeon0915/DataRepository/master/LAB_data/screenshot/스플래시 화면 (1).png"  width="25%"/> &nbsp;&nbsp;
+<img src="https://raw.githubusercontent.com/Donghyeon0915/DataRepository/master/LAB_data/screenshot/스플래시 화면 (2).png"  width="25%"/> &nbsp;&nbsp;
+<img src="https://raw.githubusercontent.com/Donghyeon0915/DataRepository/master/LAB_data/screenshot/스플래시 화면 (3).png"  width="25%"/> &nbsp;&nbsp;
+<img src="https://raw.githubusercontent.com/Donghyeon0915/DataRepository/master/LAB_data/screenshot/스플래시 화면 (4).png"  width="25%"/> &nbsp;&nbsp;
+<img src="https://raw.githubusercontent.com/Donghyeon0915/DataRepository/master/LAB_data/screenshot/스플래시 화면 (5).png"  width="25%"/> &nbsp;&nbsp;
+<img src="https://raw.githubusercontent.com/Donghyeon0915/DataRepository/master/LAB_data/screenshot/스플래시 화면 (6).png"  width="25%"/> &nbsp;&nbsp;
+
 </div>
 
 <br><br>
 
-> **체크리스트**를 통한 **습관 관리**
-- **체크리스트**를 통해 **교정에 관련된 습관** 등을 **관리**할 수 있습니다.
-- **등록된 체크리스트**는 **홈 화면**에서 바로 **확인이 가능**합니다.
+> **로그인**
+
 <div align="center">
-   <img src="https://raw.githubusercontent.com/Donghyeon0915/ToothFairy_data/master/screenshot/1) 홈 화면 목업.png"  width="25%"/> &nbsp;&nbsp;
-   <img src="https://raw.githubusercontent.com/Donghyeon0915/ToothFairy_data/master/screenshot/2) 체크리스트 목업.png"  width="25%"/>&nbsp;&nbsp;
+   <img src="https://raw.githubusercontent.com/Donghyeon0915/ToothFairy_data/master/screenshot/로그인.png"  width="25%"/> &nbsp;&nbsp;
 </div>
 
 <br><br>

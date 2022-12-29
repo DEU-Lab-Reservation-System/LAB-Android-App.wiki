@@ -57,18 +57,18 @@ It provides a classroom status inquiry function in real time for the convenience
 > **로그인**
 
 <div align="center">
-   <img src="https://raw.githubusercontent.com/Donghyeon0915/ToothFairy_data/master/screenshot/로그인.png"  width="25%"/> &nbsp;&nbsp;
+<img src="https://raw.githubusercontent.com/Donghyeon0915/DataRepository/master/LAB_data/screenshot/로그인.png"  width="25%"/> &nbsp;&nbsp;
 </div>
 
 <br><br>
 
-> **사용자 교정 결과 통계화 및 시각화**
-- **사용자의 교정 결과**를 **날짜별**로 **분류**합니다.
-- **어떤 부분**에서 **잘**했는지, **부족**했는지, **교정기는 얼마나 착용**했는지 등을 **한 눈에 알 수 있습니다.**
+> **회원가입 & 토큰 인증**
 
 <div align="center">
-   <img src="https://raw.githubusercontent.com/Donghyeon0915/ToothFairy_data/master/screenshot/3) 착용 통계 목업.png"  width="25%"/>&nbsp;&nbsp;
-   <img src="https://raw.githubusercontent.com/Donghyeon0915/ToothFairy_data/master/screenshot/6) 프로필 목업.png"  width="25%"/>&nbsp;&nbsp;
+   <img src="https://raw.githubusercontent.com/Donghyeon0915/DataRepository/master/LAB_data/screenshot/회원가입 (1).png"  width="20%"/> &nbsp;&nbsp;
+   <img src="https://raw.githubusercontent.com/Donghyeon0915/DataRepository/master/LAB_data/screenshot/회원가입 (2).png"  width="20%"/> &nbsp;&nbsp;
+   <img src="https://raw.githubusercontent.com/Donghyeon0915/DataRepository/master/LAB_data/screenshot/회원가입 (3).png"  width="20%"/> &nbsp;&nbsp;
+   <img src="https://raw.githubusercontent.com/Donghyeon0915/DataRepository/master/LAB_data/screenshot/토큰 입력.png"  width="20%"/> &nbsp;&nbsp;
 </div>
 
 <br><br>
